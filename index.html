@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>见字如面</title>
+<style>
+body{margin:0;background:#f5f1e8;color:#29251f;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:720px;margin:auto;padding:28px 22px 50px}
+.card{background:#fffdf8;border-radius:18px;padding:30px 24px;box-shadow:0 8px 30px #00000012}
+h1{text-align:center;font-family:serif;font-size:30px;letter-spacing:4px;margin:5px 0 28px}
+p{font-size:17px;line-height:2;margin:0 0 15px;text-align:justify}
+.quote{text-align:center;font-family:serif;font-size:20px;margin:25px 0}
+.sign{text-align:right;margin-top:30px}
+#page{display:none}
+.login{min-height:85vh;display:flex;align-items:center;justify-content:center}
+.loginbox{text-align:center;width:min(360px,90vw)}
+input{box-sizing:border-box;width:100%;padding:13px 15px;border:1px solid #d8d0c3;border-radius:10px;font-size:16px}
+button{margin-top:12px;width:100%;padding:13px;border:0;border-radius:10px;background:#29251f;color:white;font-size:16px}
+.err{height:24px;color:#b33;margin-top:8px}
+</style>
+</head>
+<body>
+<div id="login" class="login">
+  <div class="loginbox">
+    <h1>见字如面</h1>
+    <p style="text-align:center">这是一封只想让你读到的信。</p>
+    <input id="pw" type="password" placeholder="请输入密码" autocomplete="off">
+    <button onclick="unlock()">打开信件</button>
+    <div id="err" class="err"></div>
+  </div>
+</div>
+
+<div id="page" class="wrap">
+<div class="card">
+<h1>见字如面</h1>
+<p>智炜：</p>
+<p>见字如面。</p>
+<p>这几天来到西安，真正意义上地走近了你，也走进了你的世界。跟着你见了一些人，见了一些事，吃了很多以前没有吃过的东西，也看到了一个和我过去认知里不太一样的世界。</p>
+<p>但比这些更重要的是，你愿意带着我去认识这个社会，去看看生活究竟是什么样子，人究竟是什么样子，一个人这一辈子又究竟应该怎么活。</p>
+<p>这几天和你聊了很多，从生活聊到事业，从人与人聊到认知，从当下聊到未来。你的很多话，我可能当时只是听见了，但回去以后却会在脑子里一遍一遍地回响。</p>
+<p>你让我开始学会复盘，学会反思，学会把经历变成自己的东西。</p>
+<p>你跟我说过的很多道理，可能我现在还无法完全理解，但我相信，随着时间过去，我会越来越明白。</p>
+<div class="quote">流水不争先，争的是滔滔不绝。</div>
+<p>这句话，我会记很久。</p>
+<p>这次来西安，我最大的收获其实不是吃了什么、玩了什么，也不是认识了多少人，而是让我真正看见了一个人在自己认定的道路上，可以走到什么样的程度。</p>
+<p>我看到了一个真正靠自己的努力，一步一步去争取、去实现、去成就自己想要的一切的人。</p>
+<p>我知道你的志向很大。</p>
+<p>你走的是一条修罗道，也是一条通天路。你身上有野心，有责任，也背负着很多别人看不到的东西。</p>
+<p>所以作为兄弟，我其实没有那么多大道理想对你说。</p>
+<p>我只希望你在一路向前的时候，也别忘了照顾好自己。</p>
+<p>别让自己一直活在焦虑里，别什么事情都一个人扛着。该拼的时候拼，该停的时候停；该向前的时候全力向前，也要偶尔回过头看看自己最开始为什么出发。</p>
+<p>你已经走得很好了。</p>
+<p>接下来的路，稳一点，再稳一点。</p>
+<p>回归本心，继续寻找真正的自己。</p>
+<p>我不知道未来我们会走到哪里，也不知道很多年以后我们会变成什么样的人。</p>
+<p>但我希望，无论以后各自走多远、经历多少事情，我们都还是兄弟。</p>
+<div class="quote">经常联系。</div>
+<p>你需要我的时候，我一直在。</p>
+<p>愿你所行皆坦途，所愿皆所得。</p>
+<p>也愿我们都能成为自己想成为的那个人。</p>
+<p class="sign">兄弟，来日方长。</p>
+</div>
+</div>
+
+<script>
+function unlock(){
+  if(document.getElementById('pw').value==='005BS'){
+    document.getElementById('login').style.display='none';
+    document.getElementById('page').style.display='block';
+  }else{
+    document.getElementById('err').textContent='密码不正确，请重新输入';
+  }
+}
+document.getElementById('pw').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+</script>
+</body>
+</html>
